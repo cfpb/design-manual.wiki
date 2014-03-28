@@ -1,21 +1,8 @@
 # On Homepage (Overview)
 
 ### Welcome to the CFPB Design Manual.  
-The Design Manual is an open-source resource built to help employees and contractors produce
-effective and visually-consistent print and digital products. The Manual includes our design
-principles, guidelines for user experience, identity standards, and code snippets for common
-user interface elements. Our internal design and development teams have been collaboratively
-developing the Manual since June 2013, and it will grow and change as we design new products
-and add staff.
+The Design Manual is an open-source resource built to help employees and contractors produce effective and visually-consistent print and digital products. The Manual includes our design principles, guidelines for user experience, identity standards, and code snippets for common user interface elements. The Manual will grow and change as we design new things.
 
-### Guides  
-Three lines here  
-
-### Identity  
-Three lines here  
-
-### UI Toolkit  
-Three lines here  
 
 ### Help us make improvements
 We have designed the Manual to be open for the public, which allows you
