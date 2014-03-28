@@ -26,7 +26,7 @@ We use our brand to help cultivate a trusted relationship with consumers and ena
 ## UI toolkit landing page
 Blah-dy-blah guidelines for use of CFPB's Capital Framework. The [Capital Framework](http://cfpb.github.io/capital-framework/) is a set of front-end components built by in-house developers to build consistent, x, y, z web products. Place to maintain code, pulls straight from Capital Framework.  
 
-A good example from Mailchimp:
+A good example from Mailchimp:  
 "A common lexicon of code and UI elements benefits us in a few ways:
 - We can build consistently and focus on workflows and logic, not web forms and list items
 - We can reuse code instead of roping in a developer
