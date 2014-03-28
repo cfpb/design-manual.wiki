@@ -29,3 +29,21 @@ including those from Mozilla, MailChimp, and the BBC. Our primary
 inspiration is the UK Government Digital Service's Service Design Manual.
 We hope ours will serve as a step toward improving user-centered design
 across all US government websites and services.
+
+## Guides landing page
+## Identity landing page
+The following guidelines
+represent the graphic
+expression of the CFPB
+brand.
+When used as the building blocks for
+visual brand communication, we can
+be confident the final output will be
+consistent and recognizable as a CFPB
+production.
+This guide holds our most up-to-date
+thinking on designing for the visual
+brand. It is a living document and
+will continue to evolve as we learn
+what works best for the CFPB and the
+people we serve.
