@@ -21,7 +21,7 @@ across all US government websites and services.
 Hmmm not sure what to say here. Best practices 
 
 ## Identity landing page
-We use our brand to help cultivate a trusted relationship with consumers and enable them to live better financial lives. These guidelines represent the most up-to-date graphic expression of the CFPB brand. When used as the building blocks for visual brand communication, we can be confident the final output will be consistent and recognizable as a CFPB production.  
+The CFPB brand helps to cultivate a trusted relationship with consumers and enable them to live better financial lives. These guidelines represent the most up-to-date visual expression of the CFPB brand, also known as identity. When used as the building blocks for visual brand communication, we can be confident the final output will be consistent and recognizable as a CFPB production.  
 
 ## UI toolkit landing page
 Blah-dy-blah guidelines for use of CFPB's Capital Framework. The [Capital Framework](http://cfpb.github.io/capital-framework/) is a set of front-end components built by in-house developers to build consistent, x, y, z web products. Place to maintain code, pulls straight from Capital Framework.  
