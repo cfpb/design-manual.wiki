@@ -46,4 +46,10 @@ thinking on designing for the visual
 brand. It is a living document and
 will continue to evolve as we learn
 what works best for the CFPB and the
-people we serve.
+people we serve.  
+We use our brand to
+help cultivate a trusted
+relationship with
+consumers and enable
+them to live better
+financial lives.
