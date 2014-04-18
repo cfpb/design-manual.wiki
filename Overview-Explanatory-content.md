@@ -24,7 +24,7 @@ Hmmm not sure what to say here. Best practices
 The CFPB brand helps to cultivate a trusted relationship with consumers and enable them to live better financial lives. These guidelines represent the most up-to-date visual expression of the CFPB brand, also known as identity. When used as the building blocks for visual communication, we can be confident the final output will be consistent and recognizable as a CFPB production.  
 
 ## UI toolkit landing page
-These are the guidelines for using CFPB's Capital Framework. The [Capital Framework](http://cfpb.github.io/capital-framework/) is a set of front-end components built by in-house developers to make creating consistent, on-brand web products as easy as possible. Place to maintain code, pulls straight from Capital Framework.  
+The UI toolkit contains guideliens for using CFPB's [Capital Framework](http://cfpb.github.io/capital-framework/), a set of front-end components built by in-house developers to make creating consistent, on-brand web products as easy as possible.  
 
 A good example from Mailchimp:  
 "A common lexicon of code and UI elements benefits us in a few ways:
