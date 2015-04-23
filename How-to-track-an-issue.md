@@ -50,6 +50,13 @@ It is the responsibility of the approver to remove the approval tag.
 - Content update – Basic content update that can be done by anyone on the team.
 - FEWD task – Content that needs to be added to the Design Manual by a front end web developer. For the new content to be properly demonstrated in the manual, a CF component may be required.
 
+We recommend adding the following checklist to an issue when it's time to publish:
+
+>Steps to close out this issue:
+- [ ] Add to the Design Manual
+- [ ] Update Capital Framework
+- [ ] Update .ai template(s) to reflect new standard
+
 #### Other
 
 **discussion** - topics up for discussion. These are not technically considered active but you might want to solicit thoughts and discussion from the Design and Development team as a whole.
