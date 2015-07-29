@@ -57,7 +57,7 @@ Click the big green **Create pull request** button, give it a basic name and des
 like "Update from upstream", and click the final **Create pull request** button.
 
 Once the page finishes loading, click the big green **Merge pull request** button,
-and then **Confirm merge**. You should now be up-to-date!
+and then **Confirm merge**. You should now be up-to-dat!
 
 ### 2. Make your edits
 
