@@ -141,4 +141,4 @@ is merged, your new edits will _also_ be added to that open pull request.
 
 ### Adding/changing images
 
-_Coming soon._
+_Coming soon. _
