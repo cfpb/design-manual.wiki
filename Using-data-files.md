@@ -22,7 +22,7 @@ and put the color-code of the color you want to refer to inside the quotation ma
 
 Then access the properties of the color you want using the pattern {{ color.PROPERTYNAME }}. Everything inside the brackets will be replaced with the value of the property you choose.
 
-For example, to display the name, hex code, and RGB values for our brand green and pacific blue, the markdown file should contain the following: 
+For example, to display the name, hex code, and RGB values for the brand green and pacific blue, the markdown file should contain the following: 
 
     {% assign color = site.data.colors["green"] %}
     
