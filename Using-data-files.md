@@ -41,3 +41,5 @@ The output will be:
 CFPB Green #20aa3f 32, 170, 63
 
 Pacific #0072ce 0, 114, 206
+
+The color codes follow the naming established for Capital Framework color variables, [which are listed here.](//github.com/cfpb/generator-cf/blob/master/app/templates/src/static/css/brand-palette.less#L112-L145)
